@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #0e0f0e; 
+    color: #111111;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #004727, #00381e); 
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 4px solid #d4af37;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #e0b422;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.menu-botoes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    background-color: #004d29;
+    border-bottom: 2px solid #ffffff;
+}
+
+.menu-botoes a {
+    text-decoration: none;
+}
+
+.menu-botoes button {
+    background-color: #01552f;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-botoes button:hover {
+    background-color: #ffffff;
+    color: #006437;
+    border-color: #d4af37;
+    transform: scale(1.05);
+}
+
+.menu-botoes button h1 {
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.conteudo {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border: 1px solid #cce0d5;
+    border-left: 6px solid #006437; 
+    box-shadow: 0 4px 10px rgba(0, 100, 55, 0.1);
+}
+
+.conteudo h2 {
+    color: #006437;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #d4af37;
+}
+
+.conteudo h3 {
+    color: #004d29;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.conteudo p {
+    margin-bottom: 12px;
+    color: #222222;
+}
+
+.conteudo ul {
+    margin-left: 20px;
+    color: #222222;
+}
+
+.conteudo ul li {
+    margin-bottom: 8px;
+}
+
+.cartao-perfil {
+    background-color: #006437; 
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 25px;
+    border: 3px solid #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.CopaDoBrasil {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 4px solid #d4af37;
+}
+
+.cartao-perfil h3 {
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+.cartao-perfil .cargo {
+    color: #d4af37;
+    font-weight: bold;
+    margin: 6px 0 12px;
+}
+
+blockquote {
+    background-color: #004d29;
+    padding: 15px;
+    font-style: italic;
+    color: #ffffff;
+    margin-bottom: 12px;
+    border: 1px solid #006437;
+    border-left: 4px solid #b5191d; /* Detalhe vermelho da Cruz de Savoia */
+    border-radius: 4px;
+}
+
+footer {
+    background-color: #00381e;
+    text-align: center;
+    padding: 20px;
+    color: #ffffff;
+    margin-top: 40px;
+    border-top: 4px solid #d4af37;
+}
